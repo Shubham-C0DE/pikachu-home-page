@@ -1,0 +1,126 @@
+@font-face {
+  font-family: pika;
+  src: url(./Pokemon\ Hollow.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  /* padding: 30px; */
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+.container {
+  height: calc(100vh - 60px);
+  width: calc(100% - 60px);
+  position: relative;
+  background-color: #fae6b4;
+  margin: 30px;
+  overflow: hidden;
+}
+
+.logo {
+  font-family: pika;
+  background-color: #fbc60a;
+  width: 50%;
+  font-weight: 900;
+  font-size: 25px;
+  padding-left: 50px;
+}
+
+.gen {
+  background-color: #fbc60a;
+  width: 50%;
+  color: #332b03;
+  font-size: 10px;
+  padding-left: 50px;
+  position: absolute;
+  top: 130px;
+  font-size: 10px;
+
+}
+
+.bold {
+  background-color: #fbc60a;
+  width: 50%;
+  height: 100%;
+  padding-left: 50px;
+  font-size: 75px;
+  padding-top: 5%;
+}
+
+.content {
+  color: #332b03;
+  /* background-color: red; */
+  position: absolute;
+  top: 48%;
+  font-size: 25px;
+  font-weight: 900;
+  margin-left: 50px;
+}
+
+.num {
+  position: absolute;
+  top: 75%;
+  color: #332b03;
+  padding-left: 50px;
+  font-weight: 900;
+  font-size: 20px;
+}
+
+.immg {
+  position: absolute;
+  top: 85%;
+  margin-left: 30px;
+  opacity: 0.2;
+}
+
+.snap {
+  position: absolute;
+  top: 5%;
+  margin-left: 39%;
+}
+
+.menu {
+  position: absolute;
+  top: 50px;
+  right: 80px;
+}
+
+.menu span {
+  display: block;
+  width: 50px;
+  height: 6px;
+  background: black;
+  margin: 10px 0;
+  border-radius: 10px;
+}
+
+.dots {
+  position: absolute;
+  top: 50%;
+  right: 80px;
+  transform: translate(-50%);
+}
+
+.dots span {
+  display: block;
+  width: 18px;
+  height: 18px;
+  background: #E5D15A;
+  border-radius: 50%;
+  margin: 15px 0;
+}
+
+.dots span.active {
+  background: black !important;
+  border: none;
+}
